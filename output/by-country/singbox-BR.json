@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇷 BR 01 - xiaoliue",
+        "🇧🇷 BR 02 - xiaoliue",
+        "🇧🇷 BR 03 - xiaoliue",
+        "🇧🇷 BR 04 - xiaoliue",
+        "🇧🇷 BR 05 - xiaoliue",
+        "🇧🇷 BR 06 - xiaoliue"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇷 BR 01 - xiaoliue",
+        "🇧🇷 BR 02 - xiaoliue",
+        "🇧🇷 BR 03 - xiaoliue",
+        "🇧🇷 BR 04 - xiaoliue",
+        "🇧🇷 BR 05 - xiaoliue",
+        "🇧🇷 BR 06 - xiaoliue"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

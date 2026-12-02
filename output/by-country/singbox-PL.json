@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - xiaoliue"
+        "🇵🇱 PL 01 - xiaoliue",
+        "🇵🇱 PL 02 - xiaoliue",
+        "🇵🇱 PL 03 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - xiaoliue"
+        "🇵🇱 PL 01 - xiaoliue",
+        "🇵🇱 PL 02 - xiaoliue",
+        "🇵🇱 PL 03 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,22 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 PL 01 - xiaoliue",
-        "🇵🇱 PL 02 - xiaoliue",
-        "🇵🇱 PL 03 - xiaoliue",
-        "🇵🇱 PL 04 - xiaoliue",
-        "🇵🇱 PL 05 - xiaoliue"
+        "🇮🇩 ID 01 - xiaoliue",
+        "🇮🇩 ID 02 - xiaoliue",
+        "🇮🇩 ID 03 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL 01 - xiaoliue",
-        "🇵🇱 PL 02 - xiaoliue",
-        "🇵🇱 PL 03 - xiaoliue",
-        "🇵🇱 PL 04 - xiaoliue",
-        "🇵🇱 PL 05 - xiaoliue"
+        "🇮🇩 ID 01 - xiaoliue",
+        "🇮🇩 ID 02 - xiaoliue",
+        "🇮🇩 ID 03 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

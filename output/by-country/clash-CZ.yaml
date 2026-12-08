@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoliue
+- name: 🇨🇿 CZ 01 - xiaoliue
   type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 5.23.53.44
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaoliue
+  - 🇨🇿 CZ 01 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaoliue
+  - 🇨🇿 CZ 01 - xiaoliue
 rules:
 - MATCH,PROXIES

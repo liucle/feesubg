@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - xiaoliue
+- name: 🇯🇵 日本 (Japan) 01 (家宽) - xiaoliue
   type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  server: 35.212.159.236
+  port: 59098
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+  servername: www.tesla.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - xiaoliue
+  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - xiaoliue
+  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaoliue
 rules:
 - MATCH,PROXIES

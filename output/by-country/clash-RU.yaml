@@ -13,16 +13,32 @@ proxies:
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoliue
   type: vless
-  server: 45.92.143.22
+  server: api.14887277.xyz
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
+  servername: bioton-trade.ru
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoliue
+  type: vless
+  server: api.14887277.xyz
+  port: 443
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bioton-trade.ru
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoliue
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaoliue
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoliue
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaoliue
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaoliue
 rules:
 - MATCH,PROXIES

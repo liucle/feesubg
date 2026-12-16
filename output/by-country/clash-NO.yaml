@@ -17,6 +17,50 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 02 - xiaoliue
   type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 03 - xiaoliue
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 04 - xiaoliue
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 05 - xiaoliue
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 06 - xiaoliue
+  type: vmess
   server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,7 +69,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.40.51.15
+- name: 🇳🇴 NO 07 - xiaoliue
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +88,11 @@ proxy-groups:
   - AUTO
   - 🇳🇴 NO 01 - xiaoliue
   - 🇳🇴 NO 02 - xiaoliue
+  - 🇳🇴 NO 03 - xiaoliue
+  - 🇳🇴 NO 04 - xiaoliue
+  - 🇳🇴 NO 05 - xiaoliue
+  - 🇳🇴 NO 06 - xiaoliue
+  - 🇳🇴 NO 07 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +100,10 @@ proxy-groups:
   proxies:
   - 🇳🇴 NO 01 - xiaoliue
   - 🇳🇴 NO 02 - xiaoliue
+  - 🇳🇴 NO 03 - xiaoliue
+  - 🇳🇴 NO 04 - xiaoliue
+  - 🇳🇴 NO 05 - xiaoliue
+  - 🇳🇴 NO 06 - xiaoliue
+  - 🇳🇴 NO 07 - xiaoliue
 rules:
 - MATCH,PROXIES

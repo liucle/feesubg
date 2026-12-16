@@ -5,39 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - xiaoliue
-  type: ss
-  server: 51.222.136.236
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 02 - xiaoliue
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 03 - xiaoliue
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 04 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 05 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -60,7 +70,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 07 - xiaoliue
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -79,18 +89,39 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 09 - xiaoliue
-  type: vless
-  server: 66.70.179.198
-  port: 2053
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-  servername: www.google.com
-  client-fingerprint: firefox
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 10 - xiaoliue
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 11 - xiaoliue
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 12 - xiaoliue
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -100,28 +131,10 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 11 - xiaoliue
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 12 - xiaoliue
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 13 - xiaoliue
   type: vmess
-  server: 178.93.212.231
-  port: 11371
+  server: 178.93.212.161
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -131,7 +144,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 14 - xiaoliue
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -141,7 +154,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 15 - xiaoliue
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -151,17 +164,18 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 16 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 17 - xiaoliue
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -191,7 +205,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 20 - xiaoliue
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -201,7 +215,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 21 - xiaoliue
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -211,24 +225,26 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 22 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 23 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 24 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -241,24 +257,26 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 25 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 26 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 27 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -280,28 +298,37 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 29 - xiaoliue
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 30 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 31 - xiaoliue
   type: vmess
-  server: 134.195.196.211
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 32 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -309,7 +336,36 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 32 - xiaoliue
+- name: 🇨🇦 加拿大 (Canada) 33 - xiaoliue
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 34 - xiaoliue
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 35 - xiaoliue
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 36 - xiaoliue
   type: vmess
   server: 178.93.212.231
   port: 11371
@@ -320,73 +376,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 33 - xiaoliue
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 34 - xiaoliue
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 35 - xiaoliue
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 36 - xiaoliue
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 37 - xiaoliue
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 38 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 39 - xiaoliue
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 40 - xiaoliue
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -395,22 +420,27 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 41 - xiaoliue
-  type: ss
-  server: 51.222.141.125
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 42 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 42 - xiaoliue
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 43 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -422,12 +452,15 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 44 - xiaoliue
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 45 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -440,54 +473,62 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 46 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 47 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 48 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 49 - xiaoliue
-  type: ss
-  server: 51.79.64.198
-  port: 8119
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 50 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 51 - xiaoliue
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -497,14 +538,15 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 52 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 53 - xiaoliue
   type: vmess
   server: 134.195.196.211
@@ -526,45 +568,39 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 55 - xiaoliue
-  type: vless
-  server: 66.163.113.9
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 56 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 57 - xiaoliue
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 58 - xiaoliue
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 59 - xiaoliue
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -574,6 +610,1009 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 59 - xiaoliue
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 60 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 61 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 62 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 63 - xiaoliue
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 64 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 65 - xiaoliue
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 66 - xiaoliue
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 67 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 68 - xiaoliue
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 69 - xiaoliue
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 70 - xiaoliue
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 71 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 72 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 73 - xiaoliue
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 74 - xiaoliue
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 75 - xiaoliue
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 76 - xiaoliue
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 77 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 78 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 79 - xiaoliue
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 80 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 81 - xiaoliue
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 82 - xiaoliue
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 83 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 84 - xiaoliue
+  type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 85 - xiaoliue
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 86 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 87 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 88 - xiaoliue
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 89 - xiaoliue
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 90 - xiaoliue
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 91 - xiaoliue
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 92 - xiaoliue
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 93 - xiaoliue
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 94 - xiaoliue
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 95 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 96 - xiaoliue
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 97 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 98 - xiaoliue
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 99 - xiaoliue
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 100 - xiaoliue
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 101 - xiaoliue
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 102 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 103 - xiaoliue
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 104 - xiaoliue
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 105 - xiaoliue
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 106 - xiaoliue
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 107 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 108 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 109 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 110 - xiaoliue
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 111 - xiaoliue
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 112 - xiaoliue
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 113 - xiaoliue
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 114 - xiaoliue
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 115 - xiaoliue
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 116 - xiaoliue
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 117 - xiaoliue
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 118 - xiaoliue
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 119 - xiaoliue
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 120 - xiaoliue
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 121 - xiaoliue
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 122 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 123 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 124 - xiaoliue
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 125 - xiaoliue
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 126 - xiaoliue
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 127 - xiaoliue
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 128 - xiaoliue
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 129 - xiaoliue
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 130 - xiaoliue
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 131 - xiaoliue
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 132 - xiaoliue
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 133 - xiaoliue
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 134 - xiaoliue
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 135 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 136 - xiaoliue
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 137 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 138 - xiaoliue
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 139 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 140 - xiaoliue
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 141 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 142 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 143 - xiaoliue
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 144 - xiaoliue
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 145 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 146 - xiaoliue
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 147 - xiaoliue
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 148 - xiaoliue
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 149 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 150 - xiaoliue
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 151 - xiaoliue
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 152 - xiaoliue
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 153 - xiaoliue
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -638,6 +1677,100 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 57 - xiaoliue
   - 🇨🇦 加拿大 (Canada) 58 - xiaoliue
   - 🇨🇦 加拿大 (Canada) 59 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 60 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 61 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 62 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 63 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 64 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 65 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 66 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 67 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 68 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 69 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 70 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 71 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 72 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 73 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 74 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 75 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 76 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 77 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 78 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 79 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 80 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 81 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 82 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 83 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 84 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 85 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 86 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 87 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 88 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 89 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 90 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 91 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 92 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 93 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 94 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 95 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 96 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 97 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 98 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 99 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 100 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 101 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 102 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 103 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 104 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 105 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 106 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 107 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 108 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 109 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 110 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 111 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 112 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 113 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 114 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 115 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 116 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 117 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 118 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 119 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 120 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 121 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 122 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 123 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 124 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 125 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 126 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 127 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 128 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 129 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 130 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 131 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 132 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 133 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 134 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 135 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 136 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 137 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 138 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 139 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 140 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 141 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 142 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 143 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 144 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 145 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 146 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 147 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 148 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 149 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 150 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 151 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 152 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 153 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -702,5 +1835,99 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 57 - xiaoliue
   - 🇨🇦 加拿大 (Canada) 58 - xiaoliue
   - 🇨🇦 加拿大 (Canada) 59 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 60 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 61 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 62 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 63 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 64 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 65 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 66 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 67 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 68 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 69 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 70 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 71 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 72 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 73 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 74 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 75 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 76 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 77 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 78 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 79 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 80 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 81 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 82 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 83 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 84 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 85 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 86 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 87 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 88 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 89 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 90 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 91 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 92 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 93 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 94 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 95 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 96 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 97 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 98 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 99 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 100 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 101 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 102 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 103 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 104 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 105 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 106 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 107 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 108 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 109 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 110 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 111 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 112 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 113 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 114 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 115 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 116 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 117 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 118 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 119 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 120 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 121 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 122 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 123 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 124 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 125 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 126 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 127 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 128 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 129 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 130 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 131 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 132 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 133 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 134 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 135 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 136 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 137 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 138 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 139 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 140 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 141 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 142 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 143 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 144 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 145 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 146 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 147 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 148 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 149 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 150 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 151 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 152 - xiaoliue
+  - 🇨🇦 加拿大 (Canada) 153 - xiaoliue
 rules:
 - MATCH,PROXIES

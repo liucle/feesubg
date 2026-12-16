@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - xiaoliue",
+        "🇳🇵 NP 02 - xiaoliue",
+        "🇳🇵 NP 03 - xiaoliue",
+        "🇳🇵 NP 04 - xiaoliue",
+        "🇳🇵 NP 05 - xiaoliue",
+        "🇳🇵 NP 06 - xiaoliue",
+        "🇳🇵 NP 07 - xiaoliue",
+        "🇳🇵 NP 08 - xiaoliue"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - xiaoliue",
+        "🇳🇵 NP 02 - xiaoliue",
+        "🇳🇵 NP 03 - xiaoliue",
+        "🇳🇵 NP 04 - xiaoliue",
+        "🇳🇵 NP 05 - xiaoliue",
+        "🇳🇵 NP 06 - xiaoliue",
+        "🇳🇵 NP 07 - xiaoliue",
+        "🇳🇵 NP 08 - xiaoliue"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

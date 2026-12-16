@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - xiaoliue",
+        "🇧🇪 BE 02 - xiaoliue",
+        "🇧🇪 BE 03 - xiaoliue",
+        "🇧🇪 BE 04 - xiaoliue",
+        "🇧🇪 BE 05 - xiaoliue",
+        "🇧🇪 BE 06 - xiaoliue",
+        "🇧🇪 BE 07 - xiaoliue",
+        "🇧🇪 BE 08 - xiaoliue",
+        "🇧🇪 BE 09 - xiaoliue",
+        "🇧🇪 BE 10 - xiaoliue",
+        "🇧🇪 BE 11 - xiaoliue",
+        "🇧🇪 BE 12 - xiaoliue",
+        "🇧🇪 BE 13 - xiaoliue",
+        "🇧🇪 BE 14 - xiaoliue",
+        "🇧🇪 BE 15 - xiaoliue"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - xiaoliue",
+        "🇧🇪 BE 02 - xiaoliue",
+        "🇧🇪 BE 03 - xiaoliue",
+        "🇧🇪 BE 04 - xiaoliue",
+        "🇧🇪 BE 05 - xiaoliue",
+        "🇧🇪 BE 06 - xiaoliue",
+        "🇧🇪 BE 07 - xiaoliue",
+        "🇧🇪 BE 08 - xiaoliue",
+        "🇧🇪 BE 09 - xiaoliue",
+        "🇧🇪 BE 10 - xiaoliue",
+        "🇧🇪 BE 11 - xiaoliue",
+        "🇧🇪 BE 12 - xiaoliue",
+        "🇧🇪 BE 13 - xiaoliue",
+        "🇧🇪 BE 14 - xiaoliue",
+        "🇧🇪 BE 15 - xiaoliue"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

@@ -30,6 +30,76 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 03 - xiaoliue
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 04 - xiaoliue
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 05 - xiaoliue
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 06 - xiaoliue
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 07 - xiaoliue
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - xiaoliue
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +107,12 @@ proxy-groups:
   - AUTO
   - 🇱🇰 LK 01 - xiaoliue
   - 🇱🇰 LK 02 - xiaoliue
+  - 🇱🇰 LK 03 - xiaoliue
+  - 🇱🇰 LK 04 - xiaoliue
+  - 🇱🇰 LK 05 - xiaoliue
+  - 🇱🇰 LK 06 - xiaoliue
+  - 🇱🇰 LK 07 - xiaoliue
+  - 🇱🇰 LK 08 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,5 +120,11 @@ proxy-groups:
   proxies:
   - 🇱🇰 LK 01 - xiaoliue
   - 🇱🇰 LK 02 - xiaoliue
+  - 🇱🇰 LK 03 - xiaoliue
+  - 🇱🇰 LK 04 - xiaoliue
+  - 🇱🇰 LK 05 - xiaoliue
+  - 🇱🇰 LK 06 - xiaoliue
+  - 🇱🇰 LK 07 - xiaoliue
+  - 🇱🇰 LK 08 - xiaoliue
 rules:
 - MATCH,PROXIES

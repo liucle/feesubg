@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - xiaoliue"
+        "🇧🇩 BD 01 - xiaoliue",
+        "🇧🇩 BD 02 - xiaoliue",
+        "🇧🇩 BD 03 - xiaoliue",
+        "🇧🇩 BD 04 - xiaoliue",
+        "🇧🇩 BD 05 - xiaoliue",
+        "🇧🇩 BD 06 - xiaoliue",
+        "🇧🇩 BD 07 - xiaoliue",
+        "🇧🇩 BD 08 - xiaoliue",
+        "🇧🇩 BD 09 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - xiaoliue"
+        "🇧🇩 BD 01 - xiaoliue",
+        "🇧🇩 BD 02 - xiaoliue",
+        "🇧🇩 BD 03 - xiaoliue",
+        "🇧🇩 BD 04 - xiaoliue",
+        "🇧🇩 BD 05 - xiaoliue",
+        "🇧🇩 BD 06 - xiaoliue",
+        "🇧🇩 BD 07 - xiaoliue",
+        "🇧🇩 BD 08 - xiaoliue",
+        "🇧🇩 BD 09 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

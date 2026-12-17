@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇸 IS 01 - xiaoliue"
+        "🇮🇸 IS 01 - xiaoliue",
+        "🇮🇸 IS 02 - xiaoliue",
+        "🇮🇸 IS 03 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇸 IS 01 - xiaoliue"
+        "🇮🇸 IS 01 - xiaoliue",
+        "🇮🇸 IS 02 - xiaoliue",
+        "🇮🇸 IS 03 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

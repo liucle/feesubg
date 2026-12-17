@@ -18,16 +18,12 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaoliue
-  type: vmess
+  type: ss
   server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaoliue
   type: vless
   server: 152.69.226.63
@@ -43,6 +39,17 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 04 - xiaoliue
   type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 05 - xiaoliue
+  type: vmess
   server: 129.154.61.196
   port: 800
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
@@ -51,7 +58,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05 - xiaoliue
+- name: 🇰🇷 韩国 (South Korea) 06 - xiaoliue
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -61,8 +68,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 06 - xiaoliue
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 07 - xiaoliue
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -75,17 +82,6 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaoliue
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 08 - xiaoliue
   type: vmess
   server: 141.164.34.105
@@ -98,29 +94,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 09 - xiaoliue
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 10 - xiaoliue
-  type: vmess
-  server: 146.56.112.110
-  port: 8888
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 11 - xiaoliue
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -131,32 +104,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇷 韩国 (South Korea) 10 - xiaoliue
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 11 - xiaoliue
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 12 - xiaoliue
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 13 - xiaoliue
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 14 - xiaoliue
   type: vmess
   server: 141.164.34.105
@@ -169,13 +161,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 15 - xiaoliue
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 16 - xiaoliue
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -186,6 +171,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇷 韩国 (South Korea) 16 - xiaoliue
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 17 - xiaoliue
   type: vmess
   server: 141.164.34.105
@@ -197,6 +195,56 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇷 韩国 (South Korea) 18 - xiaoliue
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 19 - xiaoliue
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 20 - xiaoliue
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 21 - xiaoliue
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 proxy-groups:
 - name: PROXIES
   type: select
@@ -219,6 +267,10 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 15 - xiaoliue
   - 🇰🇷 韩国 (South Korea) 16 - xiaoliue
   - 🇰🇷 韩国 (South Korea) 17 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 18 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 19 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 20 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 21 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -241,5 +293,9 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 15 - xiaoliue
   - 🇰🇷 韩国 (South Korea) 16 - xiaoliue
   - 🇰🇷 韩国 (South Korea) 17 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 18 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 19 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 20 - xiaoliue
+  - 🇰🇷 韩国 (South Korea) 21 - xiaoliue
 rules:
 - MATCH,PROXIES

@@ -6,18 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - xiaoliue",
-        "🇨🇴 CO 02 - xiaoliue",
-        "🇨🇴 CO 03 - xiaoliue"
+        "🇹🇲 TM 01 - xiaoliue",
+        "🇹🇲 TM 02 - xiaoliue",
+        "🇹🇲 TM 03 - xiaoliue",
+        "🇹🇲 TM 04 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - xiaoliue",
-        "🇨🇴 CO 02 - xiaoliue",
-        "🇨🇴 CO 03 - xiaoliue"
+        "🇹🇲 TM 01 - xiaoliue",
+        "🇹🇲 TM 02 - xiaoliue",
+        "🇹🇲 TM 03 - xiaoliue",
+        "🇹🇲 TM 04 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

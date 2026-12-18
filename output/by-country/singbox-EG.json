@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 EG 01 - xiaoliue"
+        "🇪🇬 EG 01 - xiaoliue",
+        "🇪🇬 EG 02 - xiaoliue",
+        "🇪🇬 EG 03 - xiaoliue",
+        "🇪🇬 EG 04 - xiaoliue",
+        "🇪🇬 EG 05 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 EG 01 - xiaoliue"
+        "🇪🇬 EG 01 - xiaoliue",
+        "🇪🇬 EG 02 - xiaoliue",
+        "🇪🇬 EG 03 - xiaoliue",
+        "🇪🇬 EG 04 - xiaoliue",
+        "🇪🇬 EG 05 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

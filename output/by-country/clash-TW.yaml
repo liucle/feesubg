@@ -6,28 +6,6 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaoliue
   type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoliue
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoliue
-  type: vmess
   server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,9 +15,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoliue
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoliue
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoliue
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -47,10 +32,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoliue
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoliue
   type: vmess
   server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoliue
+  type: vmess
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,15 +57,15 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaoliue
   type: vmess
   server: 136.176.200.6
@@ -80,10 +76,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaoliue
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,18 +90,18 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 09 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - xiaoliue
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,7 +123,18 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - xiaoliue
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.8
+- name: 🇹🇼 中国台湾 (Taiwan) 13 - xiaoliue
+  type: vmess
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -135,14 +142,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 13 - xiaoliue
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 136.176.200.15
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - xiaoliue
   type: vmess
   server: 136.176.200.15
@@ -156,15 +156,15 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 15 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 16 - xiaoliue
   type: vmess
   server: 136.176.200.6
@@ -178,8 +178,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 17 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -189,8 +189,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - xiaoliue
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -222,28 +222,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 21 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 22 - xiaoliue
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 23 - xiaoliue
-  type: vmess
   server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -253,10 +231,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 24 - xiaoliue
+- name: 🇹🇼 中国台湾 (Taiwan) 22 - xiaoliue
   type: vmess
   server: 136.176.200.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 23 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 24 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -274,18 +274,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 26 - xiaoliue
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.200.8
 - name: 🇹🇼 中国台湾 (Taiwan) 27 - xiaoliue
   type: vmess
   server: 136.176.200.15
@@ -310,39 +306,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 29 - xiaoliue
   type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.200.8
-- name: 🇹🇼 中国台湾 (Taiwan) 30 - xiaoliue
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 31 - xiaoliue
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 32 - xiaoliue
-  type: vmess
   server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -352,14 +315,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 33 - xiaoliue
+- name: 🇹🇼 中国台湾 (Taiwan) 30 - xiaoliue
   type: ss
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 34 - xiaoliue
+- name: 🇹🇼 中国台湾 (Taiwan) 31 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.8
+- name: 🇹🇼 中国台湾 (Taiwan) 32 - xiaoliue
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -370,6 +344,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 33 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 34 - xiaoliue
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 35 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 36 - xiaoliue
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.8
+- name: 🇹🇼 中国台湾 (Taiwan) 37 - xiaoliue
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 38 - xiaoliue
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -409,6 +449,10 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 32 - xiaoliue
   - 🇹🇼 中国台湾 (Taiwan) 33 - xiaoliue
   - 🇹🇼 中国台湾 (Taiwan) 34 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 35 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 36 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 37 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 38 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -448,5 +492,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 32 - xiaoliue
   - 🇹🇼 中国台湾 (Taiwan) 33 - xiaoliue
   - 🇹🇼 中国台湾 (Taiwan) 34 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 35 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 36 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 37 - xiaoliue
+  - 🇹🇼 中国台湾 (Taiwan) 38 - xiaoliue
 rules:
 - MATCH,PROXIES

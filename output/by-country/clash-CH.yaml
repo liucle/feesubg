@@ -6,21 +6,28 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - xiaoliue
   type: ss
-  server: 79.127.184.75
+  server: 79.127.184.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - xiaoliue
   type: ss
-  server: 79.127.184.118
+  server: 149.50.214.4
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - xiaoliue
+  type: ss
+  server: 149.50.214.4
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 04 - xiaoliue
   type: vmess
-  server: 178.83.209.60
+  server: 178.83.209.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,14 +35,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 04 - xiaoliue
-  type: ss
-  server: 178.94.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 - name: 🇨🇭 CH 05 - xiaoliue
   type: vmess
   server: 178.83.209.60
@@ -49,95 +49,6 @@ proxies:
   servername: 178.83.209.60
 - name: 🇨🇭 CH 06 - xiaoliue
   type: vmess
-  server: 186.190.215.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.190.215.53
-- name: 🇨🇭 CH 07 - xiaoliue
-  type: ss
-  server: 23.166.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 08 - xiaoliue
-  type: ss
-  server: 186.190.215.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 09 - xiaoliue
-  type: ss
-  server: 149.50.214.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 10 - xiaoliue
-  type: ss
-  server: 149.50.214.4
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 11 - xiaoliue
-  type: ss
-  server: 23.166.88.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 12 - xiaoliue
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 13 - xiaoliue
-  type: vmess
-  server: 82.153.233.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 14 - xiaoliue
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 15 - xiaoliue
-  type: vmess
-  server: 186.190.215.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.190.215.53
-- name: 🇨🇭 CH 16 - xiaoliue
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 17 - xiaoliue
-  type: vmess
   server: 178.83.209.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -147,21 +58,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.83.209.60
-- name: 🇨🇭 CH 18 - xiaoliue
+- name: 🇨🇭 CH 07 - xiaoliue
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 08 - xiaoliue
   type: ss
   server: 186.190.215.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 19 - xiaoliue
-  type: ss
-  server: 186.190.215.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 20 - xiaoliue
+- name: 🇨🇭 CH 09 - xiaoliue
   type: vmess
   server: 178.94.213.8
   port: 1270
@@ -172,9 +83,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 21 - xiaoliue
+- name: 🇨🇭 CH 10 - xiaoliue
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 11 - xiaoliue
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 12 - xiaoliue
   type: vmess
-  server: 178.83.209.42
+  server: 178.83.209.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -182,15 +107,54 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.209.42
-- name: 🇨🇭 CH 22 - xiaoliue
+  servername: 178.83.209.69
+- name: 🇨🇭 CH 13 - xiaoliue
+  type: vmess
+  server: 82.153.233.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.233.80
+- name: 🇨🇭 CH 14 - xiaoliue
   type: ss
-  server: 23.166.88.3
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 23 - xiaoliue
+- name: 🇨🇭 CH 15 - xiaoliue
+  type: ss
+  server: 186.190.215.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 16 - xiaoliue
+  type: ss
+  server: 23.166.88.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 17 - xiaoliue
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 18 - xiaoliue
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 19 - xiaoliue
   type: vmess
   server: 178.83.209.60
   port: 11371
@@ -201,20 +165,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.83.209.60
-- name: 🇨🇭 CH 24 - xiaoliue
+- name: 🇨🇭 CH 20 - xiaoliue
   type: vmess
-  server: 82.153.233.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.233.80
-- name: 🇨🇭 CH 25 - xiaoliue
-  type: vmess
-  server: 178.83.209.51
+  server: 82.153.233.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -222,15 +175,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.209.51
-- name: 🇨🇭 CH 26 - xiaoliue
+  servername: 82.153.233.15
+- name: 🇨🇭 CH 21 - xiaoliue
   type: ss
-  server: 79.127.184.76
+  server: 186.190.215.82
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 27 - xiaoliue
+- name: 🇨🇭 CH 22 - xiaoliue
   type: vmess
   server: 186.190.215.53
   port: 1270
@@ -241,7 +194,75 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.190.215.53
+- name: 🇨🇭 CH 23 - xiaoliue
+  type: vmess
+  server: 82.153.233.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 24 - xiaoliue
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 25 - xiaoliue
+  type: ss
+  server: 23.166.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 26 - xiaoliue
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.60
+- name: 🇨🇭 CH 27 - xiaoliue
+  type: ss
+  server: 79.127.184.78
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 28 - xiaoliue
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 29 - xiaoliue
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 30 - xiaoliue
+  type: ss
+  server: 149.50.214.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 31 - xiaoliue
   type: vmess
   server: 186.190.215.53
   port: 1270
@@ -252,14 +273,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 29 - xiaoliue
-  type: ss
-  server: 186.190.215.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 30 - xiaoliue
+- name: 🇨🇭 CH 32 - xiaoliue
   type: vmess
   server: 82.153.233.80
   port: 1270
@@ -270,21 +284,92 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 31 - xiaoliue
+- name: 🇨🇭 CH 33 - xiaoliue
   type: ss
-  server: 149.50.214.2
+  server: 79.127.184.82
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 32 - xiaoliue
+- name: 🇨🇭 CH 34 - xiaoliue
+  type: ss
+  server: 23.166.88.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 35 - xiaoliue
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 36 - xiaoliue
+  type: ss
+  server: 82.153.233.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 37 - xiaoliue
+  type: ss
+  server: 149.50.214.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 38 - xiaoliue
   type: ss
   server: 82.153.233.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 33 - xiaoliue
+- name: 🇨🇭 CH 39 - xiaoliue
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 40 - xiaoliue
+  type: ss
+  server: 79.127.184.76
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 41 - xiaoliue
+  type: ss
+  server: 23.166.88.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 42 - xiaoliue
+  type: vmess
+  server: 82.153.233.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.233.15
+- name: 🇨🇭 CH 43 - xiaoliue
+  type: vmess
+  server: 186.190.215.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.190.215.53
+- name: 🇨🇭 CH 44 - xiaoliue
   type: vmess
   server: 82.153.233.80
   port: 1270
@@ -295,9 +380,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.153.233.80
-- name: 🇨🇭 CH 34 - xiaoliue
+- name: 🇨🇭 CH 45 - xiaoliue
   type: vmess
-  server: 82.153.233.15
+  server: 178.83.209.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -305,25 +390,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.153.233.15
-- name: 🇨🇭 CH 35 - xiaoliue
+  servername: ''
+- name: 🇨🇭 CH 46 - xiaoliue
   type: ss
-  server: 23.166.88.147
+  server: 23.166.88.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 36 - xiaoliue
+- name: 🇨🇭 CH 47 - xiaoliue
   type: vmess
-  server: 82.153.233.15
-  port: 11371
+  server: 186.190.215.53
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.153.233.15
+  servername: 186.190.215.53
 proxy-groups:
 - name: PROXIES
   type: select
@@ -365,6 +450,17 @@ proxy-groups:
   - 🇨🇭 CH 34 - xiaoliue
   - 🇨🇭 CH 35 - xiaoliue
   - 🇨🇭 CH 36 - xiaoliue
+  - 🇨🇭 CH 37 - xiaoliue
+  - 🇨🇭 CH 38 - xiaoliue
+  - 🇨🇭 CH 39 - xiaoliue
+  - 🇨🇭 CH 40 - xiaoliue
+  - 🇨🇭 CH 41 - xiaoliue
+  - 🇨🇭 CH 42 - xiaoliue
+  - 🇨🇭 CH 43 - xiaoliue
+  - 🇨🇭 CH 44 - xiaoliue
+  - 🇨🇭 CH 45 - xiaoliue
+  - 🇨🇭 CH 46 - xiaoliue
+  - 🇨🇭 CH 47 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -406,5 +502,16 @@ proxy-groups:
   - 🇨🇭 CH 34 - xiaoliue
   - 🇨🇭 CH 35 - xiaoliue
   - 🇨🇭 CH 36 - xiaoliue
+  - 🇨🇭 CH 37 - xiaoliue
+  - 🇨🇭 CH 38 - xiaoliue
+  - 🇨🇭 CH 39 - xiaoliue
+  - 🇨🇭 CH 40 - xiaoliue
+  - 🇨🇭 CH 41 - xiaoliue
+  - 🇨🇭 CH 42 - xiaoliue
+  - 🇨🇭 CH 43 - xiaoliue
+  - 🇨🇭 CH 44 - xiaoliue
+  - 🇨🇭 CH 45 - xiaoliue
+  - 🇨🇭 CH 46 - xiaoliue
+  - 🇨🇭 CH 47 - xiaoliue
 rules:
 - MATCH,PROXIES

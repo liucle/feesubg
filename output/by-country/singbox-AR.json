@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - xiaoliue"
+        "🇦🇷 AR 01 - xiaoliue",
+        "🇦🇷 AR 02 - xiaoliue",
+        "🇦🇷 AR 03 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - xiaoliue"
+        "🇦🇷 AR 01 - xiaoliue",
+        "🇦🇷 AR 02 - xiaoliue",
+        "🇦🇷 AR 03 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

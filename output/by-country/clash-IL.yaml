@@ -5,35 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - xiaoliue
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
-- name: 🇮🇱 IL 02 - xiaoliue
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
-- name: 🇮🇱 IL 03 - xiaoliue
   type: ss
   server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇱 IL 04 - xiaoliue
+- name: 🇮🇱 IL 02 - xiaoliue
+  type: ss
+  server: 79.176.255.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇱 IL 03 - xiaoliue
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -44,17 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 05 - xiaoliue
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +37,6 @@ proxy-groups:
   - 🇮🇱 IL 01 - xiaoliue
   - 🇮🇱 IL 02 - xiaoliue
   - 🇮🇱 IL 03 - xiaoliue
-  - 🇮🇱 IL 04 - xiaoliue
-  - 🇮🇱 IL 05 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,7 +45,5 @@ proxy-groups:
   - 🇮🇱 IL 01 - xiaoliue
   - 🇮🇱 IL 02 - xiaoliue
   - 🇮🇱 IL 03 - xiaoliue
-  - 🇮🇱 IL 04 - xiaoliue
-  - 🇮🇱 IL 05 - xiaoliue
 rules:
 - MATCH,PROXIES

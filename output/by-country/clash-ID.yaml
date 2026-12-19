@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 05 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 06 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 07 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 08 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -102,29 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 10 - xiaoliue
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 11 - xiaoliue
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,8 +117,6 @@ proxy-groups:
   - 🇮🇩 ID 07 - xiaoliue
   - 🇮🇩 ID 08 - xiaoliue
   - 🇮🇩 ID 09 - xiaoliue
-  - 🇮🇩 ID 10 - xiaoliue
-  - 🇮🇩 ID 11 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -155,7 +131,5 @@ proxy-groups:
   - 🇮🇩 ID 07 - xiaoliue
   - 🇮🇩 ID 08 - xiaoliue
   - 🇮🇩 ID 09 - xiaoliue
-  - 🇮🇩 ID 10 - xiaoliue
-  - 🇮🇩 ID 11 - xiaoliue
 rules:
 - MATCH,PROXIES

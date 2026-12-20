@@ -34,28 +34,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇮🇸 IS 04 - xiaoliue
-  type: vmess
-  server: 158.173.199.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇸 IS 05 - xiaoliue
-  type: vmess
-  server: leviko-is3633.shopingggg.ir
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: 🇮🇸 IS 06 - xiaoliue
   type: ss
   server: 45.133.192.254
   port: 19999
@@ -71,8 +49,6 @@ proxy-groups:
   - 🇮🇸 IS 02 - xiaoliue
   - 🇮🇸 IS 03 - xiaoliue
   - 🇮🇸 IS 04 - xiaoliue
-  - 🇮🇸 IS 05 - xiaoliue
-  - 🇮🇸 IS 06 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,7 +58,5 @@ proxy-groups:
   - 🇮🇸 IS 02 - xiaoliue
   - 🇮🇸 IS 03 - xiaoliue
   - 🇮🇸 IS 04 - xiaoliue
-  - 🇮🇸 IS 05 - xiaoliue
-  - 🇮🇸 IS 06 - xiaoliue
 rules:
 - MATCH,PROXIES

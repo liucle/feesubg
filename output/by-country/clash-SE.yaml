@@ -6,6 +6,35 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xiaoliue
   type: vmess
+  server: 151.247.88.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 02 - xiaoliue
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 03 - xiaoliue
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.35
+- name: 🇸🇪 SE 04 - xiaoliue
+  type: vmess
   server: 45.159.13.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,9 +44,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 02 - xiaoliue
+- name: 🇸🇪 SE 05 - xiaoliue
   type: vmess
-  server: 151.247.88.60
+  server: 151.247.88.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,48 +54,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.60
-- name: 🇸🇪 SE 03 - xiaoliue
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
-- name: 🇸🇪 SE 04 - xiaoliue
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 05 - xiaoliue
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 151.247.88.33
 - name: 🇸🇪 SE 06 - xiaoliue
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.53
-- name: 🇸🇪 SE 07 - xiaoliue
   type: vmess
   server: 151.247.88.8
   port: 1270
@@ -77,18 +66,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 08 - xiaoliue
-  type: vmess
-  server: 151.247.88.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.60
-- name: 🇸🇪 SE 09 - xiaoliue
+- name: 🇸🇪 SE 07 - xiaoliue
   type: vmess
   server: 151.247.88.69
   port: 11371
@@ -99,47 +77,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.69
-- name: 🇸🇪 SE 10 - xiaoliue
+- name: 🇸🇪 SE 08 - xiaoliue
+  type: vless
+  server: 109.120.155.155
+  port: 444
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 09 - xiaoliue
   type: ss
-  server: 45.159.13.9
+  server: 151.247.88.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 11 - xiaoliue
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.53
-- name: 🇸🇪 SE 12 - xiaoliue
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - xiaoliue
-  type: vmess
-  server: 151.247.88.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 14 - xiaoliue
+- name: 🇸🇪 SE 10 - xiaoliue
   type: vmess
   server: 62.93.166.148
   port: 1270
@@ -150,7 +109,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 15 - xiaoliue
+- name: 🇸🇪 SE 11 - xiaoliue
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 12 - xiaoliue
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 13 - xiaoliue
   type: vmess
   server: 151.247.88.60
   port: 11371
@@ -161,9 +138,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.60
+- name: 🇸🇪 SE 14 - xiaoliue
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.35
+- name: 🇸🇪 SE 15 - xiaoliue
+  type: ss
+  server: 151.247.88.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇸🇪 SE 16 - xiaoliue
   type: vmess
-  server: 151.247.88.87
+  server: 151.247.88.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -171,7 +166,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇪 SE 17 - xiaoliue
   type: ss
   server: 138.199.55.243
@@ -181,7 +176,7 @@ proxies:
   udp: true
 - name: 🇸🇪 SE 18 - xiaoliue
   type: vmess
-  server: 151.247.88.26
+  server: 62.93.166.169
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -192,7 +187,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 19 - xiaoliue
   type: vmess
-  server: 151.247.88.62
+  server: 45.159.13.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -200,25 +195,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 20 - xiaoliue
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 21 - xiaoliue
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -243,8 +220,6 @@ proxy-groups:
   - 🇸🇪 SE 17 - xiaoliue
   - 🇸🇪 SE 18 - xiaoliue
   - 🇸🇪 SE 19 - xiaoliue
-  - 🇸🇪 SE 20 - xiaoliue
-  - 🇸🇪 SE 21 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -269,7 +244,5 @@ proxy-groups:
   - 🇸🇪 SE 17 - xiaoliue
   - 🇸🇪 SE 18 - xiaoliue
   - 🇸🇪 SE 19 - xiaoliue
-  - 🇸🇪 SE 20 - xiaoliue
-  - 🇸🇪 SE 21 - xiaoliue
 rules:
 - MATCH,PROXIES

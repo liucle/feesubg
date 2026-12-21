@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - xiaoliue"
+        "🇭🇷 HR 01 - xiaoliue",
+        "🇭🇷 HR 02 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - xiaoliue"
+        "🇭🇷 HR 01 - xiaoliue",
+        "🇭🇷 HR 02 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - xiaoliue
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇩 ID 02 - xiaoliue
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -21,8 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 03 - xiaoliue
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 02 - xiaoliue
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -33,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 04 - xiaoliue
+- name: 🇮🇩 ID 03 - xiaoliue
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -43,7 +36,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇮🇩 ID 04 - xiaoliue
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 05 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -57,15 +61,15 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 06 - xiaoliue
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 07 - xiaoliue
   type: vmess
   server: 87.229.48.6
@@ -98,8 +102,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 10 - xiaoliue
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 11 - xiaoliue
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -109,7 +124,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
+- name: 🇮🇩 ID 12 - xiaoliue
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,6 +147,8 @@ proxy-groups:
   - 🇮🇩 ID 08 - xiaoliue
   - 🇮🇩 ID 09 - xiaoliue
   - 🇮🇩 ID 10 - xiaoliue
+  - 🇮🇩 ID 11 - xiaoliue
+  - 🇮🇩 ID 12 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,5 +164,7 @@ proxy-groups:
   - 🇮🇩 ID 08 - xiaoliue
   - 🇮🇩 ID 09 - xiaoliue
   - 🇮🇩 ID 10 - xiaoliue
+  - 🇮🇩 ID 11 - xiaoliue
+  - 🇮🇩 ID 12 - xiaoliue
 rules:
 - MATCH,PROXIES

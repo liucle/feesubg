@@ -4,28 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 CL 01 - xiaoliue
+- name: 🇰🇿 KZ 01 - xiaoliue
   type: vmess
-  server: 207.210.103.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: 207.210.103.6
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: viber.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 CL 01 - xiaoliue
+  - 🇰🇿 KZ 01 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 CL 01 - xiaoliue
+  - 🇰🇿 KZ 01 - xiaoliue
 rules:
 - MATCH,PROXIES

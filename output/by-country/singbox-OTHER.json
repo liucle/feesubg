@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaoliue",
-        "🌐 其他地区 (Other) 02 - xiaoliue",
-        "🌐 其他地区 (Other) 03 - xiaoliue",
-        "🌐 其他地区 (Other) 04 - xiaoliue",
-        "🌐 其他地区 (Other) 05 - xiaoliue"
+        "🌐 其他地区 (Other) 01 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaoliue",
-        "🌐 其他地区 (Other) 02 - xiaoliue",
-        "🌐 其他地区 (Other) 03 - xiaoliue",
-        "🌐 其他地区 (Other) 04 - xiaoliue",
-        "🌐 其他地区 (Other) 05 - xiaoliue"
+        "🌐 其他地区 (Other) 01 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

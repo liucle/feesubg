@@ -14,10 +14,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 02 - xiaoliue
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 03 - xiaoliue
+  type: vmess
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,13 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 03 - xiaoliue
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇱🇰 LK 04 - xiaoliue
   type: vmess
   server: 95.134.118.6
@@ -46,7 +50,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 05 - xiaoliue
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -57,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 06 - xiaoliue
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,45 +72,27 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 07 - xiaoliue
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 08 - xiaoliue
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 95.134.118.8
 - name: 🇱🇰 LK 09 - xiaoliue
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 10 - xiaoliue
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 11 - xiaoliue
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -117,6 +103,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 10 - xiaoliue
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 11 - xiaoliue
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇱🇰 LK 12 - xiaoliue
   type: vmess
   server: 95.134.118.15
@@ -127,8 +135,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 13 - xiaoliue
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 14 - xiaoliue
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 15 - xiaoliue
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -139,6 +165,57 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 16 - xiaoliue
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 17 - xiaoliue
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 18 - xiaoliue
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 19 - xiaoliue
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 20 - xiaoliue
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -157,6 +234,13 @@ proxy-groups:
   - 🇱🇰 LK 11 - xiaoliue
   - 🇱🇰 LK 12 - xiaoliue
   - 🇱🇰 LK 13 - xiaoliue
+  - 🇱🇰 LK 14 - xiaoliue
+  - 🇱🇰 LK 15 - xiaoliue
+  - 🇱🇰 LK 16 - xiaoliue
+  - 🇱🇰 LK 17 - xiaoliue
+  - 🇱🇰 LK 18 - xiaoliue
+  - 🇱🇰 LK 19 - xiaoliue
+  - 🇱🇰 LK 20 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -175,5 +259,12 @@ proxy-groups:
   - 🇱🇰 LK 11 - xiaoliue
   - 🇱🇰 LK 12 - xiaoliue
   - 🇱🇰 LK 13 - xiaoliue
+  - 🇱🇰 LK 14 - xiaoliue
+  - 🇱🇰 LK 15 - xiaoliue
+  - 🇱🇰 LK 16 - xiaoliue
+  - 🇱🇰 LK 17 - xiaoliue
+  - 🇱🇰 LK 18 - xiaoliue
+  - 🇱🇰 LK 19 - xiaoliue
+  - 🇱🇰 LK 20 - xiaoliue
 rules:
 - MATCH,PROXIES

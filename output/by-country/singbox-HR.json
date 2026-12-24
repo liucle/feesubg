@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇭🇷 HR 01 - xiaoliue",
+        "🇭🇷 HR 02 - xiaoliue",
+        "🇭🇷 HR 03 - xiaoliue",
+        "🇭🇷 HR 04 - xiaoliue",
+        "🇭🇷 HR 05 - xiaoliue"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇭🇷 HR 01 - xiaoliue",
+        "🇭🇷 HR 02 - xiaoliue",
+        "🇭🇷 HR 03 - xiaoliue",
+        "🇭🇷 HR 04 - xiaoliue",
+        "🇭🇷 HR 05 - xiaoliue"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

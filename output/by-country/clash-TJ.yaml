@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇹🇯 TJ 02 - xiaoliue
   type: vmess
   server: 186.241.190.8
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.17
+  servername: None
 - name: 🇹🇯 TJ 04 - xiaoliue
   type: vmess
   server: 186.241.190.15
@@ -50,8 +50,41 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 05 - xiaoliue
   type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 06 - xiaoliue
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇯 TJ 07 - xiaoliue
+  type: vmess
   server: 186.241.190.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 08 - xiaoliue
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,6 +102,9 @@ proxy-groups:
   - 🇹🇯 TJ 03 - xiaoliue
   - 🇹🇯 TJ 04 - xiaoliue
   - 🇹🇯 TJ 05 - xiaoliue
+  - 🇹🇯 TJ 06 - xiaoliue
+  - 🇹🇯 TJ 07 - xiaoliue
+  - 🇹🇯 TJ 08 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,5 +115,8 @@ proxy-groups:
   - 🇹🇯 TJ 03 - xiaoliue
   - 🇹🇯 TJ 04 - xiaoliue
   - 🇹🇯 TJ 05 - xiaoliue
+  - 🇹🇯 TJ 06 - xiaoliue
+  - 🇹🇯 TJ 07 - xiaoliue
+  - 🇹🇯 TJ 08 - xiaoliue
 rules:
 - MATCH,PROXIES

@@ -16,20 +16,23 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇽 MX 02 - xiaoliue
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇲🇽 MX 03 - xiaoliue
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 04 - xiaoliue
   type: vmess
-  server: 151.242.20.17
-  port: 1270
+  server: 151.242.20.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -37,28 +40,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 04 - xiaoliue
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇲🇽 MX 05 - xiaoliue
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇲🇽 MX 06 - xiaoliue
   type: vmess
   server: 151.242.20.24
@@ -69,90 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 07 - xiaoliue
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 08 - xiaoliue
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 09 - xiaoliue
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 10 - xiaoliue
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 11 - xiaoliue
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 12 - xiaoliue
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 13 - xiaoliue
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 14 - xiaoliue
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.8
-- name: 🇲🇽 MX 15 - xiaoliue
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -164,15 +69,6 @@ proxy-groups:
   - 🇲🇽 MX 04 - xiaoliue
   - 🇲🇽 MX 05 - xiaoliue
   - 🇲🇽 MX 06 - xiaoliue
-  - 🇲🇽 MX 07 - xiaoliue
-  - 🇲🇽 MX 08 - xiaoliue
-  - 🇲🇽 MX 09 - xiaoliue
-  - 🇲🇽 MX 10 - xiaoliue
-  - 🇲🇽 MX 11 - xiaoliue
-  - 🇲🇽 MX 12 - xiaoliue
-  - 🇲🇽 MX 13 - xiaoliue
-  - 🇲🇽 MX 14 - xiaoliue
-  - 🇲🇽 MX 15 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -184,14 +80,5 @@ proxy-groups:
   - 🇲🇽 MX 04 - xiaoliue
   - 🇲🇽 MX 05 - xiaoliue
   - 🇲🇽 MX 06 - xiaoliue
-  - 🇲🇽 MX 07 - xiaoliue
-  - 🇲🇽 MX 08 - xiaoliue
-  - 🇲🇽 MX 09 - xiaoliue
-  - 🇲🇽 MX 10 - xiaoliue
-  - 🇲🇽 MX 11 - xiaoliue
-  - 🇲🇽 MX 12 - xiaoliue
-  - 🇲🇽 MX 13 - xiaoliue
-  - 🇲🇽 MX 14 - xiaoliue
-  - 🇲🇽 MX 15 - xiaoliue
 rules:
 - MATCH,PROXIES

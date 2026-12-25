@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - xiaoliue"
+        "🇰🇿 KZ 01 - xiaoliue",
+        "🇰🇿 KZ 02 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - xiaoliue"
+        "🇰🇿 KZ 01 - xiaoliue",
+        "🇰🇿 KZ 02 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 RO 01 - xiaoliue",
-        "🇷🇴 RO 02 - xiaoliue"
+        "🇰🇿 KZ 01 - xiaoliue",
+        "🇰🇿 KZ 02 - xiaoliue",
+        "🇰🇿 KZ 03 - xiaoliue",
+        "🇰🇿 KZ 04 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - xiaoliue",
-        "🇷🇴 RO 02 - xiaoliue"
+        "🇰🇿 KZ 01 - xiaoliue",
+        "🇰🇿 KZ 02 - xiaoliue",
+        "🇰🇿 KZ 03 - xiaoliue",
+        "🇰🇿 KZ 04 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

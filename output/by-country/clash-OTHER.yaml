@@ -6,109 +6,21 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaoliue
   type: vless
-  server: 172.66.214.132
+  server: 104.21.70.21
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: xx.jimobenpao.com
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - xiaoliue
   type: vless
-  server: 172.64.156.164
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 03 - xiaoliue
-  type: vmess
-  server: 172.67.156.116
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - xiaoliue
-  type: vless
-  server: 104.18.94.107
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - xiaoliue
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - xiaoliue
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 07 - xiaoliue
-  type: vmess
-  server: 172.67.156.116
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 08 - xiaoliue
-  type: vless
-  server: 104.19.173.68
+  server: 172.67.161.104
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -127,12 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - xiaoliue
   - 🌐 其他地区 (Other) 02 - xiaoliue
-  - 🌐 其他地区 (Other) 03 - xiaoliue
-  - 🌐 其他地区 (Other) 04 - xiaoliue
-  - 🌐 其他地区 (Other) 05 - xiaoliue
-  - 🌐 其他地区 (Other) 06 - xiaoliue
-  - 🌐 其他地区 (Other) 07 - xiaoliue
-  - 🌐 其他地区 (Other) 08 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,11 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - xiaoliue
   - 🌐 其他地区 (Other) 02 - xiaoliue
-  - 🌐 其他地区 (Other) 03 - xiaoliue
-  - 🌐 其他地区 (Other) 04 - xiaoliue
-  - 🌐 其他地区 (Other) 05 - xiaoliue
-  - 🌐 其他地区 (Other) 06 - xiaoliue
-  - 🌐 其他地区 (Other) 07 - xiaoliue
-  - 🌐 其他地区 (Other) 08 - xiaoliue
 rules:
 - MATCH,PROXIES

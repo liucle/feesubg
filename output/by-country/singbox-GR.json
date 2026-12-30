@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - xiaoliue"
+        "🇬🇷 GR 01 - xiaoliue",
+        "🇬🇷 GR 02 - xiaoliue",
+        "🇬🇷 GR 03 - xiaoliue",
+        "🇬🇷 GR 04 - xiaoliue",
+        "🇬🇷 GR 05 - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - xiaoliue"
+        "🇬🇷 GR 01 - xiaoliue",
+        "🇬🇷 GR 02 - xiaoliue",
+        "🇬🇷 GR 03 - xiaoliue",
+        "🇬🇷 GR 04 - xiaoliue",
+        "🇬🇷 GR 05 - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -33,7 +33,7 @@ proxies:
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
-      Host: ''
+      Host: None
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoliue
   type: vless
   server: 202.85.53.7

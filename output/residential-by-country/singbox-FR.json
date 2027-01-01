@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - xiaoliue",
-        "🇮🇷 IR 02 - xiaoliue",
-        "🇮🇷 IR 03 - xiaoliue",
-        "🇮🇷 IR 04 - xiaoliue"
+        "🇫🇷 法国 (France) 01 (家宽) - xiaoliue"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaoliue",
-        "🇮🇷 IR 02 - xiaoliue",
-        "🇮🇷 IR 03 - xiaoliue",
-        "🇮🇷 IR 04 - xiaoliue"
+        "🇫🇷 法国 (France) 01 (家宽) - xiaoliue"
       ],
       "url": "https://www.google.com/generate_204"
     },

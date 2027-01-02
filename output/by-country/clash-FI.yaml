@@ -15,17 +15,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 02 - xiaoliue
+  type: vless
+  server: binder.kedrnet-02.ru
+  port: 443
+  uuid: ddf5c7b1-5730-4f9c-996b-e63fcf0a6276
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+  servername: binder.kedrnet-02.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - xiaoliue
+  - 🇫🇮 FI 02 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - xiaoliue
+  - 🇫🇮 FI 02 - xiaoliue
 rules:
 - MATCH,PROXIES

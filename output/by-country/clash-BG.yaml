@@ -13,15 +13,15 @@ proxies:
   udp: true
 - name: 🇧🇬 BG 02 - xiaoliue
   type: vmess
-  server: 82.22.99.17
-  port: 1270
+  server: 82.22.99.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.17
+  servername: ''
 - name: 🇧🇬 BG 03 - xiaoliue
   type: vmess
   server: 82.22.99.6
@@ -43,40 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 05 - xiaoliue
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇬 BG 06 - xiaoliue
-  type: vmess
-  server: 82.22.99.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 07 - xiaoliue
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: 82.22.99.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,9 +53,6 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaoliue
   - 🇧🇬 BG 03 - xiaoliue
   - 🇧🇬 BG 04 - xiaoliue
-  - 🇧🇬 BG 05 - xiaoliue
-  - 🇧🇬 BG 06 - xiaoliue
-  - 🇧🇬 BG 07 - xiaoliue
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,8 +62,5 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaoliue
   - 🇧🇬 BG 03 - xiaoliue
   - 🇧🇬 BG 04 - xiaoliue
-  - 🇧🇬 BG 05 - xiaoliue
-  - 🇧🇬 BG 06 - xiaoliue
-  - 🇧🇬 BG 07 - xiaoliue
 rules:
 - MATCH,PROXIES
